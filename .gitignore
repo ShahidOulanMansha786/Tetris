@@ -1,0 +1,11 @@
+# compiled binary
+tetris
+
+# object files
+*.o
+
+# VS Code settings
+.vscode/
+
+# system files
+.DS_Store
